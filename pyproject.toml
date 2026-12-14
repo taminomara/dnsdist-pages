@@ -1,0 +1,12 @@
+[project]
+name = "dnsdist-pages"
+version = "0.1.0"
+description = "dnsdist reference pages written entirely in Lua definition files"
+requires-python = ">=3.12"
+dependencies = [
+    "sphinx-lua-ls>=3.13",
+    "sphinx-autobuild>=2025.8.25",
+]
+
+[tool.uv]
+package = false
